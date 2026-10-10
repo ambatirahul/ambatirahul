@@ -1,0 +1,25 @@
+{
+  "name": "voice-intake-agent",
+  "version": "1.0.0",
+  "description": "AI phone agent that answers calls, collects caller details, and emails them to you",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "simulate": "node scripts/simulate-call.js",
+    "test-email": "node scripts/test-email.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.133.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.3.0",
+    "nodemailer": "^10.0.16",
+    "twilio": "^5.13.1",
+    "ws": "^8.22.0"
+  }
+}
